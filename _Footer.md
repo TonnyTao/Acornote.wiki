@@ -1,1 +1,1 @@
-Tonny and Sunn, Mobile developer and Designer in NZ.
+Tonny and Sunm, Mobile developer and Designer in NZ.
