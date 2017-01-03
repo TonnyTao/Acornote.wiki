@@ -1,1 +1,1 @@
-Tonny and Sunm, Mobile developer and Designer in NZ.[Site](https://tonnysunm.github.io)
+Tonny and Sunm, Mobile developer and Designer in NZ. [Site](https://tonnysunm.github.io)
